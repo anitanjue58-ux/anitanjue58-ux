@@ -1,16 +1,55 @@
-## Hi there 👋
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelPro Agency</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
 
-<!--
-**anitanjue58-ux/anitanjue58-ux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<header>
+    <h1>TravelPro Agency</h1>
+    <p>Explore the World With Us</p>
+</header>
 
-Here are some ideas to get you started:
+<section class="packages">
+    <h2>Travel Packages</h2>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+    <div class="card">
+        <h3>Dubai</h3>
+        <p>$1200</p>
+    </div>
+
+    <div class="card">
+        <h3>Paris</h3>
+        <p>$1800</p>
+    </div>
+
+    <div class="card">
+        <h3>London</h3>
+        <p>$2500</p>
+    </div>
+</section>
+
+<section class="booking">
+    <h2>Booking & Commission Calculator</h2>
+
+    <input type="text" id="customer" placeholder="Customer Name">
+
+    <select id="price">
+        <option value="1200">Dubai - $1200</option>
+        <option value="1800">Paris - $1800</option>
+        <option value="2500">London - $2500</option>
+    </select>
+
+    <input type="number" id="commission" placeholder="Commission %" value="10">
+
+    <button onclick="calculate()">Calculate</button>
+
+    <div id="result"></div>
+</section>
+
+<script src="js/app.js"></script>
+</body>
+</html>
